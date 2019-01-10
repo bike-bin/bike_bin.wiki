@@ -76,6 +76,7 @@ Parts
 -new?
 -width
 -diameter
+-type (road, touring, cyclocross/gravel, mountain)
 
 11. Rear Mech (derailleurs)
 -brand
